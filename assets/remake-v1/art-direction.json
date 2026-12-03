@@ -1,0 +1,74 @@
+{
+  "project": "MOB BR remake",
+  "date": "2026-11-19",
+  "generation": "built-in image_gen; GIF assembled from generated frames",
+  "players": [
+    {
+      "ref": "references/player-07.png",
+      "name": "デンデン",
+      "appearance": "黄色い体、ピンクの猫耳フード、黒い丸サングラス",
+      "direction": "少し小さめ。銃のグリップを指で包み、07.pngの正しい持ち方を維持。",
+      "role": null
+    },
+    {
+      "ref": "references/player-02.png",
+      "name": "ピンク",
+      "appearance": "ピンクのフード、黒い顔、黄色い丸眼鏡",
+      "direction": "片手に丸い盾、もう片手に小型ハンドガン。",
+      "role": null
+    },
+    {
+      "ref": "references/player-06.png",
+      "name": null,
+      "appearance": "青緑の猫耳保安官帽、金髪の三つ編み、青緑の丸眼鏡とコート",
+      "role": null
+    }
+  ],
+  "style": {
+    "genre": "2DカートゥーンFPS",
+    "background": "繊細なグラデーションと金属質感",
+    "avoid": [
+      "タペストリー",
+      "安易なダイヤ装飾",
+      "ブラシ文字",
+      "過度な装飾",
+      "3D玩具風"
+    ]
+  },
+  "assets": {
+    "logo": "logo.png",
+    "title": "title-v3.png",
+    "main": "main.png",
+    "opening": "opening-v3.png",
+    "loading": "loading.gif",
+    "loadingSource": "loading-sheet.png"
+  },
+  "notes": [
+    "イラスト素材とプレビューを作成済み。既存ゲーム画面への差し替えは未実施。",
+    "loading.gifは生成絵2フレームによる手入れの短いループ。",
+    "3人の役職対応は未確定。"
+  ],
+  "prompts": {
+    "title": "Use case: illustration-story. Production illustration for MOB BR cartoon FPS remake. Three attached images are CHARACTER IDENTITY REFERENCES, not edit targets. Include exactly these three protagonists, preserve distinctive silhouettes, clothing colors, faces, glasses, proportions: yellow creature pink cat-ear hoodie black round sunglasses; tiny pink-hooded black face yellow round goggles brown gloves and boots and round pink shield; teal cat-ear sheriff hat paw badge, blond braids, black face teal glasses and teal/gold tactical coat. Hand-inked expressive 2D cartoon game art with confident outlines, restrained cel shading, subtle gradients and finely controlled brushed-metal lighting in background. Coherent simplified hard-surface FPS world, intentional graphic shapes, clean compositions, not photorealistic not glossy toy 3D. No random decorative clutter, no tapestry, no diamonds/gems, no brush lettering, no floating symbols, no watermarks. Keep anatomy and costume identity consistent. Backgrounds must have delicate gradient transitions and subtle metallic material accents. No text or UI. Asset: portrait 2:3 TITLE SCREEN key art. Three heroes stand together on a launch platform, ready for a match, friendly confident team chemistry, pink hoodie dual pistols safely lowered, pink hood shield and compact sci-fi carbine, teal sheriff compact rifle. Art-directed futuristic practice arena behind them, curved concrete architecture and brushed blue steel, soft dawn sky gradient. All three full bodies within central lower 65%, clear calm upper 25% for separately overlaid logo, clear lower 10% for start button. Strong appealing silhouettes, no cropped heads or hats. Image itself contains NO WORDS.",
+    "titleRevision": "Edit this title illustration precisely. Preserve its entire background, framing, sky gradient, metal texture, linework, 3-character composition and all costume identities. Requested corrections ONLY: the left small pink hooded black-face yellow-goggles character PINK must carry the round pink shield on one arm, and hold ONE compact pistol with the OTHER hand only; remove the extra gun-supporting hand, make hand/arm anatomy clear and natural. The central yellow pink-cat-ear-hoodie creature DENDEN should be about 12 percent smaller overall, standing on same ground plane, slightly smaller than PINK, and clearly hold a compact revolver in each hand with visible natural grip on the handles, barrels pointed downward away from friends. Current guns appear hung from hands; redraw them as convincingly gripped guns. Keep teal sheriff exactly unchanged. No words. High quality clean hand-inked 2D cartoon.",
+    "weaponCorrection": "Image 1 is the EDIT TARGET. Image 2 is the authoritative DENDEN HAND-AND-REVOLVER POSE REFERENCE. Correct only weapon handling and scale where specified, preserve the scene, drawing style, background, camera and three identities. DENDEN is the small yellow pink-cat-hoodie creature. Draw his two revolvers and both hands following image 2 closely: short black pistol GRIPS point down into the palms, four yellow fingers wrap around each GRIP, index fingers adjacent to trigger guards, thumbs on the opposite grip side, barrels extend FORWARD away from knuckles. Elbows bent, revolvers held upright near waist-to-chest height, muzzles directed diagonally outward and slightly up as in the reference, NOT dangling down and NOT held by barrels or cylinders. Distinct visible black grip below the cylinder. His body stays small, a little shorter than pink hood companion. PINK is the pink hood black-face gold-goggles character: ONE round pink shield on one arm and ONE SMALL HANDGUN held by the grip with the other hand, no rifle, no second supporting gun hand. Teal sheriff unchanged. No text.",
+    "others": [
+      [
+        "logo",
+        "Use case: logo-brand. Create finished standalone transparent-background title logo for a charming 2D cartoon FPS game. Exact only text: MOB BR. Custom clean heavy rounded industrial lettering with purposeful asymmetrical notches, black ink outline, restrained brushed gunmetal silver faces with subtle cool gradient and small pink and teal inset accents matching the team, flat illustrated depth, crisp readable at small mobile sizes. Wide compact wordmark, no characters, no shield crest, no banner/tapestry, no gems/diamonds, no brush type, no extra words, no watermark. Real transparent alpha background."
+      ],
+      [
+        "main",
+        "Use case: illustration-story. Production illustration for MOB BR cartoon FPS remake. Three attached images are CHARACTER IDENTITY REFERENCES, not edit targets. Include exactly these three protagonists, preserve distinctive silhouettes, clothing colors, faces, glasses, proportions: yellow creature pink cat-ear hoodie black round sunglasses; tiny pink-hooded black face yellow round goggles brown gloves and boots and round pink shield; teal cat-ear sheriff hat paw badge, blond braids, black face teal glasses and teal/gold tactical coat. Hand-inked expressive 2D cartoon game art with confident outlines, restrained cel shading, subtle gradients and finely controlled brushed-metal lighting in background. Coherent simplified hard-surface FPS world, intentional graphic shapes, clean compositions, not photorealistic not glossy toy 3D. No random decorative clutter, no tapestry, no diamonds/gems, no brush lettering, no floating symbols, no watermarks. Keep anatomy and costume identity consistent. Backgrounds must have delicate gradient transitions and subtle metallic material accents. No text or UI. Asset: portrait 2:3 MAIN MENU background illustration. Cozy compact futuristic team ready room opening onto the training arena. Three heroes casually together around equipment lockers and one small mission table in middle third: yellow pink-cat hoodie seated checking compact pistol, pink hood goggles pointing to blank tactical map, teal sheriff standing checking equipment. Warm practical ceiling lamp meets cool teal reflected brushed steel. Subtle sky-blue to slate gradient across architectural surfaces. Clear quiet upper 15% for player info and lower 30% dark uncluttered floor for overlaid buttons. NOT a UI mockup. No text."
+      ],
+      [
+        "opening",
+        "Use case: illustration-story. Production illustration for MOB BR cartoon FPS remake. Three attached images are CHARACTER IDENTITY REFERENCES, not edit targets. Include exactly these three protagonists, preserve distinctive silhouettes, clothing colors, faces, glasses, proportions: yellow creature pink cat-ear hoodie black round sunglasses; tiny pink-hooded black face yellow round goggles brown gloves and boots and round pink shield; teal cat-ear sheriff hat paw badge, blond braids, black face teal glasses and teal/gold tactical coat. Hand-inked expressive 2D cartoon game art with confident outlines, restrained cel shading, subtle gradients and finely controlled brushed-metal lighting in background. Coherent simplified hard-surface FPS world, intentional graphic shapes, clean compositions, not photorealistic not glossy toy 3D. No random decorative clutter, no tapestry, no diamonds/gems, no brush lettering, no floating symbols, no watermarks. Keep anatomy and costume identity consistent. Backgrounds must have delicate gradient transitions and subtle metallic material accents. No text or UI. Asset: wide 16:9 TOURNAMENT OPENING cinematic illustration. Three protagonists run together out of an arena entrance into a circular combat stadium, dynamic low three-quarter camera, character silhouettes in foreground central lower half. Yellow pink cat hoodie hero has dual pistols; pink hood blackface goggles hero carries round pink shield and compact carbine; teal sheriff carries rifle. Friendly competitive sports atmosphere, curved stands implied by clean shapes not crowds or extra characters, distant floodlights, softly graded twilight blue atmosphere, precisely inked gunmetal architecture. Clear upper quarter for separately overlaid event title. No text."
+      ],
+      [
+        "loading-sheet",
+        "Use case: illustration-story. Production illustration for MOB BR cartoon FPS remake. Three attached images are CHARACTER IDENTITY REFERENCES, not edit targets. Include exactly these three protagonists, preserve distinctive silhouettes, clothing colors, faces, glasses, proportions: yellow creature pink cat-ear hoodie black round sunglasses; tiny pink-hooded black face yellow round goggles brown gloves and boots and round pink shield; teal cat-ear sheriff hat paw badge, blond braids, black face teal glasses and teal/gold tactical coat. Hand-inked expressive 2D cartoon game art with confident outlines, restrained cel shading, subtle gradients and finely controlled brushed-metal lighting in background. Coherent simplified hard-surface FPS world, intentional graphic shapes, clean compositions, not photorealistic not glossy toy 3D. No random decorative clutter, no tapestry, no diamonds/gems, no brush lettering, no floating symbols, no watermarks. Keep anatomy and costume identity consistent. Backgrounds must have delicate gradient transitions and subtle metallic material accents. No text or UI. Asset: ANIMATION SPRITE SHEET for a looping loading GIF. One PNG arranged EXACTLY 2 columns by 2 rows, FOUR equal landscape frames, no gaps, no borders, no frame numbers. Each frame is same fixed camera, same composition and same background of a SIMPLE compact cartoon FPS gunsmith workbench with soft blue-gray gradient wall and finely brushed metallic desk, a few tools arranged neatly. Exactly the three reference protagonists as very small cute chibis sit side by side behind workbench cleaning their own unloaded sci-fi guns with cloths. Pink cat hoodie left, pink hood shield character center (shield rests beside bench), teal braided sheriff right. Frame 1 hands at starting position; frame 2 cloths and hands shift slightly to right; frame 3 hands shift slightly left; frame 4 returns almost to starting pose with gentle blink. Keep guns, faces, costumes and entire background perfectly consistent across four frames, only subtle hand wipes and blinking vary. All characters fully contained in every frame. Flat 2D inked cartoon, no words, no diamonds, no tapestries. Overall square sprite sheet, each tile 2:1 landscape."
+      ]
+    ]
+  }
+}

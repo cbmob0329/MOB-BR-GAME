@@ -1,3 +1,4 @@
+import {applyCpuSkillEdits} from '../../data/cpu-editor-skills.js?v=1';
 /**
  * MOB BR tournament runtime and resume-state manager.
  *
@@ -9,57 +10,57 @@
 import {
   STORAGE_KEYS,
   calculateChecksum,
-} from "../main/state.js?v=78";
+} from "../main/state.js?v=80";
 import {
   TOURNAMENT_BRIDGE_VERSION,
   TOURNAMENT_ENTRY_SCHEMA_VERSION,
   TOURNAMENT_RESUME_SCHEMA_VERSION,
   readTournamentEntryFromStorage,
   validateTournamentEntryData,
-} from "../main/tournament-bridge.js?v=78";
+} from "../main/tournament-bridge.js?v=80";
 import {
   CPU_LOCAL_DATA_VERSION,
   CPU_LOCAL_MASTER_VERSION,
-} from "../../data/cpu-local-data.js?v=78";
+} from "../../data/cpu-local-data.js?v=80";
 import {
   CPU_NATIONAL_DATA_VERSION,
   CPU_NATIONAL_MASTER_VERSION,
-} from "../../data/cpu-national-data.js?v=78";
+} from "../../data/cpu-national-data.js?v=80";
 import {
   CPU_WORLD_DATA_VERSION,
   CPU_WORLD_MASTER_VERSION,
-} from "../../data/cpu-world-data.js?v=78";
+} from "../../data/cpu-world-data.js?v=80";
 import {
   LOCAL_CPU_TEAMS,
   NATIONAL_CPU_TEAMS,
   getWorldCpuTeamsForYear,
-} from "../../data/cpu-league-registry.js?v=78";
+} from "../../data/cpu-league-registry.js?v=80";
 import {
   characterValueToRank,
   rankToCharacterValue,
-} from "../../data/game-data.js?v=78";
+} from "../../data/game-data.js?v=80";
 import {
   effectiveCharacterRank,
   selectCpuMotivation,
-} from "../../data/motivation-data.js?v=78";
+} from "../../data/motivation-data.js?v=80";
 import {
   buildCpuBattleStats,
   calculateMaxHp,
   getRoleCommonSkills,
   resolveCpuRankFromRange,
   resolveCpuWeaponProfile,
-} from "../../data/battle-config.js?v=78";
+} from "../../data/battle-config.js?v=80";
 import {
   resolveCpuTeamMaster,
-} from "../../data/circuit-data.js?v=78";
+} from "../../data/circuit-data.js?v=80";
 import {
   applyMatchPlanToDraft,
   getMatchParticipantIds,
-} from "./circuit.js?v=78";
+} from "./circuit.js?v=80";
 import {
   createCpuFlavorSkills,
   createCpuFlavorWeaponName,
-} from "../../data/cpu-flavor-data.js?v=78";
+} from "../../data/cpu-flavor-data.js?v=80";
 
 export const TOURNAMENT_RUNTIME_VERSION =
   "mobbr-tournament-runtime-2.5.0";
@@ -864,7 +865,7 @@ function createCpuSkillSnapshots(
       commonSkills,
     });
 
-  return flavored.map(
+  return applyCpuSkillEdits(flavored.map(
     (skill, index) => {
       const uniqueSkillId =
         player.skillProfile ===
@@ -908,7 +909,7 @@ function createCpuSkillSnapshots(
           uniqueSkillId,
       };
     },
-  );
+  ), player.editorSkills);
 }
 
 function cpuRankRangeMidpoint(range) {

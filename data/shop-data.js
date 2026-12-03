@@ -1,4 +1,4 @@
-import {autoItem} from "./auto-items.js?v=78";
+import {autoItem} from "./auto-items.js?v=80";
 /**
  * MOB BR shop and consumable item master data.
  *

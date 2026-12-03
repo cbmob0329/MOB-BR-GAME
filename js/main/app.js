@@ -1,7 +1,7 @@
-import {diamondPrice} from "../../data/simple-growth.js?v=78";
-import { presentTeamDebut } from './team-debut.js?v=78';
-import { presentPracticeReport } from "./practice-report.js?v=78";
-import { nextTournamentText, weeklyGrowthSummary, lastWeekTraining } from "./training-view.js?v=78";
+import {diamondPrice} from "../../data/simple-growth.js?v=80";
+import { presentTeamDebut } from './team-debut.js?v=80';
+import { presentPracticeReport } from "./practice-report.js?v=80";
+import { nextTournamentText, weeklyGrowthSummary, lastWeekTraining } from "./training-view.js?v=80";
 /**
  * MOB BR main-screen application shell.
  *
@@ -19,10 +19,10 @@ import {
   assetPath,
   detectAssetPrefix,
   installAssetFallbacks,
-} from "../assets.js?v=78";
+} from "../assets.js?v=80";
 import {
   fitPortraits,
-} from "../portrait-fit.js?v=78";
+} from "../portrait-fit.js?v=80";
 import {
   SaveError,
   SaveNotFoundError,
@@ -32,7 +32,7 @@ import {
   grantEmployeeCookingPointsToDraft,
   queueWeeklyEventToDraft,
   resolveWeeklyEventToDraft,
-} from "./state.js?v=78";
+} from "./state.js?v=80";
 import {
   applyPlayerStatUpgradePlanToDraft,
   applyTestMaxPlayerBuildToDraft,
@@ -56,38 +56,38 @@ import {
   upgradePlayerSkillToDraft,
   upgradePlayerStatToDraft,
   upgradeWeaponStatToDraft,
-} from "./team.js?v=78";
+} from "./team.js?v=80";
 import {
   getSpecialAbility,
-} from "../../data/special-ability-50-data.js?v=78";
+} from "../../data/special-ability-50-data.js?v=80";
 import {
   getCompanyRankData,
-} from "../../data/game-data.js?v=78";
+} from "../../data/game-data.js?v=80";
 import {
   effectiveCharacterRank,
   motivationDisplay,
-} from "../../data/motivation-data.js?v=78";
+} from "../../data/motivation-data.js?v=80";
 import {
   getRoomMaster,
-} from "../../data/collection-data.js?v=78";
+} from "../../data/collection-data.js?v=80";
 import {
   EMPLOYEE_RULES,
   getEmployeeRankData,
   getTotalEmployeeHpBonus,
-} from "../../data/employee-data.js?v=78";
+} from "../../data/employee-data.js?v=80";
 import {
   formatWeeklyEventText,
   getWeeklyEvent,
-} from "../../data/weekly-event-data.js?v=78";
+} from "../../data/weekly-event-data.js?v=80";
 import {
   createManagementController,
   getTournamentWeekStatus,
   renderManagementSection,
-} from "./management.js?v=78";
+} from "./management.js?v=80";
 import {
   createTournamentBridgeController,
   renderTournamentSchedule,
-} from "./tournament-bridge.js?v=78";
+} from "./tournament-bridge.js?v=80";
 
 export const APP_VERSION = "mobbr-main-app-4.1.2";
 

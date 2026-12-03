@@ -7,7 +7,7 @@ const modules=new Map(),chunks=[];
 function bundle(file){
  file=path.resolve(file);if(modules.has(file))return modules.get(file);
  const id=`module${modules.size}`;modules.set(file,id);
- let source=fs.readFileSync(file,'utf8');
+ let source=fs.readFileSync(file,'utf8').replace(/[ \t]+$/gm,'');
  source=source.replace(/import\s*\{([^}]+)\}\s*from\s*['"]([^'"]+)['"];?/g,(_,names,ref)=>{
   const dependency=bundle(path.resolve(path.dirname(file),ref.split('?')[0]));
   return `const {${names.replace(/\bas\b/g,':')}}=${dependency};`;

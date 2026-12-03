@@ -8,10 +8,10 @@
 
 import {
   clamp,
-} from "../../data/game-data.js?v=78";
+} from "../../data/game-data.js?v=80";
 import {
   getMatchParticipantCount,
-} from "./circuit.js?v=78";
+} from "./circuit.js?v=80";
 
 export const ROUND_INTEGRATION_VERSION =
   "mobbr-tournament-round-2.0.0";

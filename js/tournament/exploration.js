@@ -1,6 +1,6 @@
-import {renderExpedition} from './expedition.js?v=78';
-import { CONSUMABLES_ENABLED } from "../../data/feature-policy.js?v=78";
-import { renderOrderPanel } from './match-experience.js?v=78';
+import {renderExpedition} from './expedition.js?v=80';
+import { CONSUMABLES_ENABLED } from "../../data/feature-policy.js?v=80";
+import { renderOrderPanel } from './match-experience.js?v=80';
 /**
  * MOB BR tournament exploration, bag, facilities, and strategy selection.
  *
@@ -9,20 +9,20 @@ import { renderOrderPanel } from './match-experience.js?v=78';
  * runtime transaction draft; the main save is never touched directly.
  */
 
-import { assetPath } from "../assets.js?v=78";
+import { assetPath } from "../assets.js?v=80";
 import {
   CONSUMABLE_ITEMS,
   ITEM_MASTER_VERSION,
   getItem,
-} from "../../data/shop-data.js?v=78";
+} from "../../data/shop-data.js?v=80";
 import {
   STRATEGIES,
   STRATEGY_RANKS,
   STRATEGY_RULES,
-} from "../../data/strategy-data.js?v=78";
+} from "../../data/strategy-data.js?v=80";
 import {
   getPlayableRoundCount,
-} from "./round.js?v=78";
+} from "./round.js?v=80";
 
 export const EXPLORATION_VERSION =
   "mobbr-tournament-exploration-1.9.1";

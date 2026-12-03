@@ -1,7 +1,7 @@
-import {selectExpeditionRouteToDraft,recommendedRoute} from './expedition.js?v=78';
-import {createLiveBattleController} from "./live-battle.js?v=78";
-import { CONSUMABLES_ENABLED } from "../../data/feature-policy.js?v=78";
-import { AUTO_PHASE_ACTIONS, BATTLE_ORDERS, renderTournamentDirector } from './match-experience.js?v=78';
+import {selectExpeditionRouteToDraft,recommendedRoute} from './expedition.js?v=80';
+import {createLiveBattleController} from "./live-battle.js?v=80";
+import { CONSUMABLES_ENABLED } from "../../data/feature-policy.js?v=80";
+import { AUTO_PHASE_ACTIONS, BATTLE_ORDERS, renderTournamentDirector } from './match-experience.js?v=80';
 /**
  * MOB BR tournament presentation flow.
  *
@@ -13,25 +13,25 @@ import {
   assetPath,
   detectAssetPrefix,
   installAssetFallbacks,
-} from "../assets.js?v=78";
+} from "../assets.js?v=80";
 import {
   motivationDisplay,
-} from "../../data/motivation-data.js?v=78";
+} from "../../data/motivation-data.js?v=80";
 import {
   TOURNAMENT_PHASES,
   createTournamentRuntimeManager,
-} from "./runtime.js?v=78";
+} from "./runtime.js?v=80";
 import {
   executeCurrentBattleToDraft,
-} from "./battle-core.js?v=78";
+} from "./battle-core.js?v=80";
 import {
   getItem,
-} from "../../data/shop-data.js?v=78";
+} from "../../data/shop-data.js?v=80";
 import {
   balanceTournamentPortraits,
   createBattlePlaybackController,
   renderBattleOutcomeScreen,
-} from "./battle-ui.js?v=78";
+} from "./battle-ui.js?v=80";
 import {
   EXPLORATION_PAGES,
   beginExplorationToDraft,
@@ -53,7 +53,7 @@ import {
   useInventoryItemToDraft,
   useMobSlotToDraft,
   useRespawnTurntableToDraft,
-} from "./exploration.js?v=78";
+} from "./exploration.js?v=80";
 import {
   advanceAwardToDraft,
   finalizeCurrentMatchToDraft,
@@ -69,13 +69,13 @@ import {
   renderReturningResultScreen,
   renderTournamentResultScreen,
   writePreparedResultToStorage,
-} from "./results.js?v=78";
+} from "./results.js?v=80";
 
 import {
   applyMatchPlanToDraft,
   circuitSectionLabel,
   isPlayerMatch,
-} from "./circuit.js?v=78";
+} from "./circuit.js?v=80";
 
 import {
   fastForwardMatchToChampionToDraft,
@@ -85,7 +85,7 @@ import {
   getRoundTarget,
   isPlayerActive,
   resolveRoundEncounterToDraft,
-} from "./round.js?v=78";
+} from "./round.js?v=80";
 
 export const TOURNAMENT_FLOW_VERSION = "mobbr-tournament-flow-3.7.0";
 

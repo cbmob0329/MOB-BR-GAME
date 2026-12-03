@@ -12,7 +12,7 @@ test('standalone editor boots without module loading or a web server',()=>{
  assert.equal((get('#teamList').innerHTML.match(/data-team=/g)||[]).length,126);
  assert.equal((get('#editor').innerHTML.match(/class="portrait"/g)||[]).length,3);
  assert.match(get('#editor').innerHTML,/Local\/L1B.png/);
- assert.match(get('#editor').innerHTML,/モブモッチ/);
+ assert.match(get('#editor').innerHTML,/モブモッチ/);assert.equal((get('#editor').innerHTML.match(/data-design-kind=/g)||[]).length,12);assert.match(get('#editor').innerHTML,/ULT/);assert.match(get('#editor').innerHTML,/data-copy-design/);
  const html=fs.readFileSync(new URL('../cpu-editor.html',import.meta.url),'utf8');
  assert.match(html,/<script defer src="js\/cpu-editor.bundle.js/);
  assert.doesNotMatch(html,/type="module"/);

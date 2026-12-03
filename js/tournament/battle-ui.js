@@ -1,5 +1,5 @@
-import { CONSUMABLES_ENABLED } from "../../data/feature-policy.js?v=78";
-import { renderBattleStory } from './match-experience.js?v=78';
+import { CONSUMABLES_ENABLED } from "../../data/feature-policy.js?v=80";
+import { renderBattleStory } from './match-experience.js?v=80';
 /**
  * MOB BR battle presentation and event playback.
  *
@@ -7,20 +7,20 @@ import { renderBattleStory } from './match-experience.js?v=78';
  * the serialized event stream without changing combat calculations.
  */
 
-import { assetPath } from "../assets.js?v=78";
+import { assetPath } from "../assets.js?v=80";
 import {
   fitPortraits,
-} from "../portrait-fit.js?v=78";
+} from "../portrait-fit.js?v=80";
 import {
   motivationDisplay,
-} from "../../data/motivation-data.js?v=78";
+} from "../../data/motivation-data.js?v=80";
 import {
   COMMENTATOR,
   COMMENTARY_VERSION,
   createBattleOutcomeCommentary,
   createCommentaryContext,
   createCommentaryDirector,
-} from "./commentary.js?v=78";
+} from "./commentary.js?v=80";
 
 export const BATTLE_UI_VERSION = "mobbr-battle-ui-2.9.0";
 export const BATTLE_REPLAY_SCHEMA_VERSION =

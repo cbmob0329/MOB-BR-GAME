@@ -7,34 +7,34 @@
  * validates the signed TournamentResultData.
  */
 
-import { assetPath } from "../assets.js?v=78";
-import { renderTournamentEpilogue } from './match-experience.js?v=78';
+import { assetPath } from "../assets.js?v=80";
+import { renderTournamentEpilogue } from './match-experience.js?v=80';
 import {
   getChampionshipPoints,
   getPlacementPoints,
-} from "../../data/game-data.js?v=78";
+} from "../../data/game-data.js?v=80";
 import {
   STRATEGY_RULES,
-} from "../../data/strategy-data.js?v=78";
+} from "../../data/strategy-data.js?v=80";
 import {
   FORMAL_CIRCUIT_RULES,
   isCasualTournamentType,
-} from "../../data/circuit-data.js?v=78";
+} from "../../data/circuit-data.js?v=80";
 import {
   createCasualTrophy,
-} from "../../data/casual-data.js?v=78";
+} from "../../data/casual-data.js?v=80";
 import {
   applyMatchPlanToDraft,
   getMatchParticipantIds,
-} from "./circuit.js?v=78";
+} from "./circuit.js?v=80";
 import {
   getPlayableRoundCount,
-} from "./round.js?v=78";
+} from "./round.js?v=80";
 import {
   finalizeTournamentResultData,
   resolvePlacementRewards,
   writeTournamentResultToStorage,
-} from "../main/tournament-bridge.js?v=78";
+} from "../main/tournament-bridge.js?v=80";
 
 export const RESULTS_VERSION =
   "mobbr-tournament-results-2.7.0";

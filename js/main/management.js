@@ -1,8 +1,8 @@
-import {AUTO_ITEMS,autoItem} from "../../data/auto-items.js?v=78";
-import {renderAutoEquipment,saveAutoEquipment} from "./auto-equipment.js?v=78";
-import { TRAINING_COURSES, trainingReward } from "../../data/simple-growth.js?v=78";
-import { CONSUMABLES_ENABLED, strategyResearchPoints } from "../../data/feature-policy.js?v=78";
-import { renderTrainingPlan, trainingGainText } from "./training-view.js?v=78";
+import {AUTO_ITEMS,autoItem} from "../../data/auto-items.js?v=80";
+import {renderAutoEquipment,saveAutoEquipment} from "./auto-equipment.js?v=80";
+import { TRAINING_COURSES, trainingReward } from "../../data/simple-growth.js?v=80";
+import { CONSUMABLES_ENABLED, strategyResearchPoints } from "../../data/feature-policy.js?v=80";
+import { renderTrainingPlan, trainingGainText } from "./training-view.js?v=80";
 /**
  * MOB BR company-management feature.
  *
@@ -12,23 +12,23 @@ import { renderTrainingPlan, trainingGainText } from "./training-view.js?v=78";
 
 import {
   assetPath,
-} from "../assets.js?v=78";
+} from "../assets.js?v=80";
 import {
   TRAINING_POINT_IDS,
   advanceGameWeek,
   getCompanyRankData,
   getTournamentEventsForDate,
-} from "../../data/game-data.js?v=78";
+} from "../../data/game-data.js?v=80";
 import {
   isCasualTournamentType,
   resolveCpuTeamMaster,
   simulateObserverCircuitEvent,
-} from "../../data/circuit-data.js?v=78";
+} from "../../data/circuit-data.js?v=80";
 import {
   TRAINING_PROGRAMS,
   calculateBadgeTrainingBonusRate,
   calculateWeeklyTraining,
-} from "../../data/training-data.js?v=78";
+} from "../../data/training-data.js?v=80";
 import {
   BADGE_PACKS,
   CARD_PACKS,
@@ -40,17 +40,17 @@ import {
   getItem,
   getWeaponSkin,
   isCardPackUnlocked,
-} from "../../data/shop-data.js?v=78";
+} from "../../data/shop-data.js?v=80";
 import {
   STRATEGY_MEETING_RULES,
   getStrategyMeetingProbabilities,
-} from "../../data/coach-data.js?v=78";
+} from "../../data/coach-data.js?v=80";
 import {
   STRATEGIES,
   STRATEGY_RANKS,
   getStrategiesByRank,
   getStrategy,
-} from "../../data/strategy-data.js?v=78";
+} from "../../data/strategy-data.js?v=80";
 import {
   BADGE_COLLECTION,
   CARD_COLLECTION,
@@ -64,7 +64,7 @@ import {
   getCollectionCompletion,
   getCollectionEntry,
   getRoomMaster,
-} from "../../data/collection-data.js?v=78";
+} from "../../data/collection-data.js?v=80";
 import {
   advanceWeeksToDraft,
   applyResourceDeltaToDraft,
@@ -73,7 +73,7 @@ import {
   purchaseDiningSetMealToDraft,
   serveDiningMealToDraft,
   settleDiningMealsToDraft,
-} from "./state.js?v=78";
+} from "./state.js?v=80";
 import {
   COOKING_RULES,
   COOKING_SCREEN_ASSETS,
@@ -90,10 +90,10 @@ import {
   getRecipeCandidates,
   isCookingJobReady,
   startCookingJobToDraft,
-} from "../../data/cooking-data.js?v=78";
+} from "../../data/cooking-data.js?v=80";
 import {
   createChampionshipStandings,
-} from "./tournament-bridge.js?v=78";
+} from "./tournament-bridge.js?v=80";
 import {
   DINING_EATING_SPEECHES,
   DINING_HUNGRY_SPEECHES,
@@ -101,7 +101,7 @@ import {
   diningWeekKey,
   getDiningMasterSpeech,
   getWeeklyDiningSets,
-} from "../../data/dining-data.js?v=78";
+} from "../../data/dining-data.js?v=80";
 
 export const MANAGEMENT_FEATURE_VERSION =
   "mobbr-management-feature-3.0.4";

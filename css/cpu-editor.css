@@ -6,3 +6,9 @@
 @media(max-width:760px){.character{grid-template-columns:90px minmax(0,1fr)}.character .strength{flex-wrap:wrap}.character .strength span:last-child{width:100%}.character label{min-width:0}}
 
 .portrait img[hidden]{display:none}.missing-portrait{color:#c4d9e5;border:1px dashed #6a8c9e;padding:12px;border-radius:8px;font-size:13px}
+
+.skill-editor{grid-column:1/-1;min-width:0;border-top:1px solid #39566a;margin-top:18px;padding-top:12px}.skill-editor h3{font-size:16px;margin:0 0 8px}.skill-editor>p,.skill-description{font-size:12px;line-height:1.7;color:#bad0e0;overflow-wrap:anywhere}.skill-slot{background:#0c2032;border:1px solid #39566a;border-radius:10px;padding:12px;margin-top:12px}.skill-slot select{margin-top:7px;font-size:13px;min-width:0}.skill-description{margin:10px 0}.skill-ct{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px}.skill-ct input{margin:0}
+
+textarea{display:block;width:100%;min-height:120px;resize:vertical;margin:7px 0 12px;padding:12px;background:#0b1b2a;color:#fff;border:1px solid #526b80;border-radius:8px;font:inherit;font-size:14px;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere}.skill-slot h4{margin:0 0 12px;color:#99ebda}.design-memo{margin:16px 0}.design-notice{font-size:13px;line-height:1.7;color:#c5dce8;border-left:3px solid #87dfd2;padding:10px 14px;background:#142b3e;border-radius:8px}[data-copy-design]{width:100%;font-size:12px}textarea:focus{outline:2px solid #7df2de;outline-offset:2px}
+
+.role-picker{grid-column:1/-1;margin:12px 0 2px}.role-picker select{margin-top:7px}@media(max-width:760px){.character .portrait{grid-row:3/6}}
